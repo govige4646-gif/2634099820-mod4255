@@ -1,0 +1,26 @@
+<ThingDefs><List> 
+	<ThingDef Type="Item" Name="Item_Dan_Mibaochange" Parent="DanBase">
+		<ThingName>秘宝换主</ThingName>
+		<TexPath>res\Sprs\object\object_plaster03</TexPath>
+		<Desc>服用此药后，把秘宝主人换成自己。</Desc>
+		<Rate>3</Rate>
+		<Beauty>5</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">			
+			<Elixir>
+				<Modifier>Dan_Mibaochange</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>5</WorkToMake>				
+			</BeMade>
+		</Item>		
+		<ProduceMode>
+        <ProduceBuildings>
+          <li>
+            <Building>MaterialWorkPlace</Building>
+            <Count>1</Count>
+          </li>
+        </ProduceBuildings>
+      </ProduceMode>
+	</ThingDef>
+</List></ThingDefs>
